@@ -186,7 +186,7 @@ def main():
     levels = public_levels(start, today)
     portrait = json.loads((MEDIA / "badge-portrait-detail.json").read_text(encoding="utf-8"))
     for mode, theme in THEMES.items():
-        (MEDIA / f"profile-mono-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
+        (MEDIA / f"profile-avatar-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
 
 
 if __name__ == "__main__":

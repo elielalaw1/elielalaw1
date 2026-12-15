@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://elielalaw1.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./media/profile-mono-dark.svg">
-      <img src="./media/profile-mono-light.svg" alt="Eli El-Alawi’s terminal profile with ASCII portrait, current roles, tech stack and 24 weeks of public GitHub activity" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./media/profile-avatar-dark.svg">
+      <img src="./media/profile-avatar-light.svg" alt="Eli El-Alawi’s terminal profile with ASCII portrait, current roles, tech stack and 24 weeks of public GitHub activity" width="100%">
     </picture>
   </a>
 </div>
