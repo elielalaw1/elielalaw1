@@ -75,44 +75,37 @@ def render(theme, portrait, start, levels):
     left, right = 441, 1047
     sweep = theme["sweep"]
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">',
         '<title id="title">Eli El-Alawi · Terminal Profile</title>',
         '<desc id="description">ASCII portrait of Eli El-Alawi. Engineer and Designer, Interaction Design master’s student at Malmö University, and an overview of public GitHub activity over 24 weeks.</desc>',
-        '<style>.portrait-sweep{opacity:0}'
-        '@media (prefers-reduced-motion:no-preference){'
-        '.portrait-sweep{animation:portrait-sweep 1.65s cubic-bezier(.22,.62,.34,1) .18s both}'
-        '@keyframes portrait-sweep{'
-        '0%{transform:translateY(0);opacity:0}'
-        '12%{opacity:.9}'
-        '78%{opacity:.85}'
-        '100%{transform:translateY(442px);opacity:0}}}</style>',
+        '''<style>
+          .portrait-sweep { opacity: 0; }
+          @media (prefers-reduced-motion: no-preference) {
+            .portrait-row {
+              animation: assemble .6s cubic-bezier(.2,.65,.3,1) var(--row-delay) both;
+            }
+            .portrait-sweep { animation: sweep 1.65s linear .08s both; }
+            @keyframes assemble {
+              0% { opacity: .14; transform: translate(var(--row-offset), -4px); }
+              35% { opacity: 1; transform: translate(var(--row-overshoot), 0); }
+              65% { opacity: .83; transform: translateX(1px); }
+              100% { opacity: 1; transform: translate(0, 0); }
+            }
+            @keyframes sweep {
+              0% { transform: translateY(0); opacity: 0; }
+              12% { opacity: .44; }
+              86% { opacity: .33; }
+              100% { transform: translateY(408px); opacity: 0; }
+            }
+          }
+        </style>''',
         '<defs>',
-        f'<linearGradient id="scan-light" x1="0%" x2="0%" y1="0%" y2="100%">'
-        f'<stop offset="0" stop-color="{sweep}" stop-opacity="0"/>'
-        f'<stop offset=".58" stop-color="{sweep}" stop-opacity=".12"/>'
-        f'<stop offset=".8" stop-color="{sweep}" stop-opacity=".9"/>'
-        f'<stop offset="1" stop-color="{sweep}" stop-opacity="0"/>'
+        '<clipPath id="portrait-frame"><rect x="17" y="58" width="388" height="409"/></clipPath>',
+        '<linearGradient id="scan-light" x1="0%" x2="0%" y1="0%" y2="100%">',
+        f'<stop offset="0" stop-color="{sweep}" stop-opacity="0"/>',
+        f'<stop offset=".93" stop-color="{sweep}" stop-opacity=".12"/>',
+        f'<stop offset="1" stop-color="{sweep}" stop-opacity=".72"/>',
         '</linearGradient>',
-        '<g id="portrait-glyphs" font-family="Menlo, Monaco, Consolas, monospace" '
-        'font-size="8.75" font-weight="700" xml:space="preserve">',
-    ]
-    for row_index, (glyphs, colours) in enumerate(portrait):
-        y = 69 + 7.72 * row_index
-        pairs = zip(glyphs, colours, strict=True)
-        column = 0
-        for tone, group in groupby(pairs, key=lambda pair: pair[1]):
-            run = "".join(glyph for glyph, _ in group)
-            leading = len(run) - len(run.lstrip())
-            visible = run.strip()
-            if visible:
-                x = 25 + 5.27 * (column + leading)
-                encoded = escape(visible).replace(" ", "&#160;")
-                svg.append(f'<text x="{x:.2f}" y="{y:.2f}" fill="{art[int(tone)]}">{encoded}</text>')
-            column += len(run)
-    svg.extend([
-        '</g>',
-        '<mask id="portrait-mask" style="mask-type:alpha" maskUnits="userSpaceOnUse" '
-        'x="20" y="59" width="370" height="407"><use xlink:href="#portrait-glyphs"/></mask>',
         '</defs>',
         '<g font-family="Menlo, Monaco, Consolas, monospace">',
         f'<rect x="1" y="1" width="1078" height="526" rx="13" fill="{bg}" stroke="{edge}" stroke-width="2"/>',
@@ -125,9 +118,33 @@ def render(theme, portrait, start, levels):
         text(540, 27, "eli@elielalaw1 · ~/profile · zsh", muted, size=15, align="middle"),
         f'<circle cx="988" cy="22" r="3" fill="{green}"/>',
         text(1047, 27, "public", muted, size=14, align="end"),
-        '<use xlink:href="#portrait-glyphs"/>',
-        '<g mask="url(#portrait-mask)">'
-        '<rect class="portrait-sweep" opacity="0" x="20" y="32" width="370" height="64" fill="url(#scan-light)"/>'
+        '<g clip-path="url(#portrait-frame)">',
+        '<g id="portrait-glyphs" font-size="8.75" font-weight="700" xml:space="preserve">',
+    ]
+    for row_index, (glyphs, colours) in enumerate(portrait):
+        if not glyphs.strip():
+            continue
+        y = 69 + 7.72 * row_index
+        offset = 17 if row_index // 4 % 2 else -17
+        delay = 95 + row_index * 29
+        svg.append(
+            f'<g class="portrait-row" style="--row-offset:{offset}px;'
+            f'--row-overshoot:{-offset // 5}px;--row-delay:{delay}ms">'
+        )
+        column = 0
+        for tone, group in groupby(zip(glyphs, colours, strict=True), key=lambda pair: pair[1]):
+            run = "".join(glyph for glyph, _ in group)
+            leading = len(run) - len(run.lstrip())
+            visible = run.strip()
+            if visible:
+                x = 25 + 5.27 * (column + leading)
+                encoded = escape(visible).replace(" ", "&#160;")
+                svg.append(f'<text x="{x:.2f}" y="{y:.2f}" fill="{art[int(tone)]}">{encoded}</text>')
+            column += len(run)
+        svg.append("</g>")
+    svg.extend([
+        '</g>',
+        '<rect class="portrait-sweep" opacity="0" x="20" y="30" width="380" height="32" fill="url(#scan-light)"/>',
         '</g>',
     ])
 
@@ -186,7 +203,7 @@ def main():
     levels = public_levels(start, today)
     portrait = json.loads((MEDIA / "badge-portrait-detail.json").read_text(encoding="utf-8"))
     for mode, theme in THEMES.items():
-        (MEDIA / f"profile-mono-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
+        (MEDIA / f"profile-boot-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
 
 
 if __name__ == "__main__":
