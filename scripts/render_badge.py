@@ -150,7 +150,7 @@ def main():
     levels = public_levels(start, today)
     portrait = (MEDIA / "badge-portrait.txt").read_text(encoding="utf-8").splitlines()
     for mode, theme in THEMES.items():
-        (MEDIA / f"terminal-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
+        (MEDIA / f"profile-ascii-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
 
 
 if __name__ == "__main__":
