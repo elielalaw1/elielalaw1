@@ -1,5 +1,4 @@
 """Render both terminal badge themes from public contribution data."""
-import base64
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from html.parser import HTMLParser
@@ -12,16 +11,16 @@ PROFILE = "elielalaw1"
 WEEKS = 24
 THEMES = {
     "dark": {
-        "bg": "#171b17", "bar": "#212820", "panel": "#1e251e",
-        "edge": "#4c5847", "text": "#f3eddb", "muted": "#b9c3ac",
-        "lime": "#d9f99a", "peach": "#edae88",
-        "levels": ("#2b3629", "#3e5637", "#557e42", "#83ad54", "#c3eb7e"),
+        "bg": "#0d1117", "bar": "#161b22", "edge": "#30363d",
+        "text": "#e6edf3", "muted": "#9da8b5", "portrait": "#c5d4dd",
+        "lime": "#78d98d", "peach": "#ffaf72", "sky": "#a7d7ff", "violet": "#d2afff",
+        "bars": ("#303943", "#487750", "#78d98d", "#65aaf2", "#a4caff"),
     },
     "light": {
-        "bg": "#f6f3e8", "bar": "#e6e9d8", "panel": "#edeede",
-        "edge": "#a7ad97", "text": "#22281e", "muted": "#4f5c46",
-        "lime": "#426b2d", "peach": "#8f4628",
-        "levels": ("#dde3d0", "#acc18d", "#83a65f", "#62883f", "#426b2d"),
+        "bg": "#f8fafc", "bar": "#edf1f5", "edge": "#b2beca",
+        "text": "#202833", "muted": "#526271", "portrait": "#33495d",
+        "lime": "#216e39", "peach": "#8f461d", "sky": "#145484", "violet": "#664498",
+        "bars": ("#c1ccd6", "#7aa787", "#307c4c", "#2575b9", "#1a5284"),
     },
 }
 
@@ -57,59 +56,90 @@ def public_levels(start, today):
     return levels
 
 
-def text(x, y, value, colour, *, size=20, weight=400):
+def text(x, y, value, colour, *, size=18, weight=400, align="start"):
     return (
         f'<text x="{x}" y="{y}" fill="{colour}" font-size="{size}" '
-        f'font-weight="{weight}">{escape(value)}</text>'
+        f'font-weight="{weight}" text-anchor="{align}">{escape(value)}</text>'
     )
 
 
 def render(theme, portrait, start, levels):
-    bg, bar, panel, edge, ink, muted, accent, peach, shades = (
-        theme[key] for key in ("bg", "bar", "panel", "edge", "text", "muted", "lime", "peach", "levels")
+    bg, bar, edge, ink, muted, art, green, orange, blue, purple, bars = (
+        theme[key] for key in ("bg", "bar", "edge", "text", "muted", "portrait",
+                               "lime", "peach", "sky", "violet", "bars")
     )
+    left, right = 441, 1047
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="516" viewBox="0 0 1080 516" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">',
         '<title id="title">Eli El-Alawi · Terminal Profile</title>',
-        '<desc id="description">Interaction Design master’s student at Malmö University and Founding Engineer and UX Lead at LikeLab. Pixel portrait and public GitHub activity for the last 24 weeks.</desc>',
-        '<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">',
-        f'<rect x="1" y="1" width="1078" height="514" rx="12" fill="{bg}" stroke="{edge}" stroke-width="2"/>',
-        f'<path d="M13 2h1054q11 0 11 11v38H2V13Q2 2 13 2Z" fill="{bar}"/>',
-        f'<path d="M2 51h1076" stroke="{edge}"/>',
-        f'<circle cx="27" cy="27" r="5" fill="{peach}"/>',
-        f'<circle cx="46" cy="27" r="5" fill="{muted}"/>',
-        f'<circle cx="65" cy="27" r="5" fill="{accent}"/>',
-        text(89, 33, "eli@github · ~/profile", ink, size=17, weight=700),
-        text(895, 33, "MALMÖ, SWEDEN", muted, size=17),
-        f'<rect x="38" y="86" width="244" height="248" fill="{panel}" stroke="{edge}"/>',
-        f'<image x="45" y="93" width="230" height="230" image-rendering="pixelated" href="data:image/png;base64,{portrait}"/>',
-        text(318, 105, "$ whoami", accent, size=21, weight=700),
-        text(315, 165, "Eli El-Alawi", ink, size=53, weight=800),
-        f'<path d="M318 184h721" stroke="{edge}"/>',
+        '<desc id="description">ASCII portrait of Eli El-Alawi. Engineer and Designer, Interaction Design master’s student at Malmö University, and an overview of public GitHub activity over 24 weeks.</desc>',
+        '<g font-family="Menlo, Monaco, Consolas, monospace">',
+        f'<rect x="1" y="1" width="1078" height="526" rx="13" fill="{bg}" stroke="{edge}" stroke-width="2"/>',
+        f'<path d="M14 2h1052q12 0 12 12v28H2V14Q2 2 14 2Z" fill="{bar}"/>',
+        f'<path d="M14 526h1052q12 0 12-12v-28H2v28q0 12 12 12Z" fill="{bar}"/>',
+        f'<path d="M2 42h1076 M2 486h1076 M416 61v404" fill="none" stroke="{edge}"/>',
+        '<circle cx="23" cy="22" r="5.5" fill="#ff6058"/>',
+        '<circle cx="42" cy="22" r="5.5" fill="#ffbf3e"/>',
+        '<circle cx="61" cy="22" r="5.5" fill="#2acb52"/>',
+        text(540, 27, "eli@elielalaw1 · ~/profile · zsh", muted, size=15, align="middle"),
+        f'<circle cx="988" cy="22" r="3" fill="{green}"/>',
+        text(1047, 27, "public", muted, size=14, align="end"),
+        f'<g xml:space="preserve" fill="{art}" font-size="11.5" font-weight="600">',
     ]
-    rows = (
-        ("STUDY", "Interaction Design MA · Malmö University"),
-        ("WORK", "Founding Engineer & UX Lead · LikeLab"),
-        ("STACK", "TypeScript · React Native · SwiftUI · Arduino"),
-        ("FOCUS", "Wearables · Sports tech · Sensor data"),
-    )
-    for index, (label, value) in enumerate(rows):
-        y = 220 + 34 * index
-        svg.extend((text(318, y, label, peach, size=17, weight=700),
-                    text(433, y, value, ink, size=20)))
+    for index, row in enumerate(portrait):
+        visible = row.lstrip()
+        if not visible:
+            continue
+        x = 21 + 6.92 * (len(row) - len(visible))
+        glyphs = escape(visible).replace(" ", "&#160;")
+        svg.append(f'<text x="{x:.2f}" y="{72 + 10.65 * index:.2f}">{glyphs}</text>')
+    svg.append("</g>")
 
-    svg.extend([
-        f'<path d="M38 365h1001" stroke="{edge}"/>',
-        text(38, 410, "PUBLIC ACTIVITY", accent, size=18, weight=700),
-        text(38, 439, "Last 24 weeks", muted, size=17),
-        '<g shape-rendering="crispEdges">',
-    ])
-    for offset in range(WEEKS * 7):
-        day = start + timedelta(days=offset)
-        week, weekday = divmod(offset, 7)
-        x, y = 318 + 30 * week, 383 + 16 * weekday
-        svg.append(f'<rect x="{x}" y="{y}" width="26" height="12" fill="{shades[levels.get(day, 0)]}"/>')
-    svg.extend(("</g>", "</g>", "</svg>"))
+    def divider(title, y):
+        line_start = left + 12 * len(title) + 10
+        svg.append(text(left, y, title, purple, size=20, weight=700))
+        svg.append(f'<path d="M{line_start} {y - 6}H{right}" stroke="{edge}"/>')
+
+    def field(label, value, y):
+        x1 = left + 10.7 * len(label) + 13
+        x2 = right - 10.4 * len(value) - 13
+        svg.append(text(left, y, label, orange, size=17))
+        if x2 > x1:
+            svg.append(f'<path d="M{x1:.1f} {y - 5}H{x2:.1f}" stroke="{edge}" stroke-width="2.5" stroke-dasharray="2 6"/>')
+        svg.append(text(right, y, value, blue, size=17, align="end"))
+
+    svg.append(text(left, 84, "eli@elielalaw1", blue, size=22, weight=700))
+    svg.append(f'<path d="M650 77H{right}" stroke="{edge}"/>')
+    fields = (
+        ("Name", "Eli El-Alawi"),
+        ("Study", "Interaction Design MA · Malmö University"),
+        ("Role", "Engineer and Designer"),
+        ("Based in", "Malmö, Sweden"),
+        ("Interests", "Wearables · Sports tech · Sensor data"),
+    )
+    for index, (label, value) in enumerate(fields):
+        field(label, value, 117 + index * 26)
+
+    divider("Public activity", 269)
+    svg.append(text(left, 305, "Last 24 weeks", orange, size=17))
+    svg.append(f'<path d="M604 311H{right}" stroke="{edge}"/>')
+    for week in range(WEEKS):
+        intensity = sum(levels.get(start + timedelta(days=week * 7 + day), 0) for day in range(7))
+        height = 3 + intensity
+        shade = 0 if intensity == 0 else min(4, 1 + intensity // 3)
+        svg.append(f'<rect x="{604 + week * 18.6:.1f}" y="{311 - height}" width="12" height="{height}" rx="1.5" fill="{bars[shade]}"/>')
+
+    field("Stack", "TypeScript · React Native · SwiftUI · Arduino", 344)
+    divider("Contact", 395)
+    field("Portfolio", "elielalaw1.github.io", 425)
+    field("LinkedIn", "linkedin.com/in/eli-el-alawi", 451)
+
+    svg.append(f'<rect x="17" y="494" width="77" height="24" rx="4" fill="{green}"/>')
+    svg.append(text(55, 511, "main", bg, size=15, align="middle", weight=700))
+    svg.append(text(111, 511, "eli@elielalaw1:~$", blue, size=15))
+    svg.append(f'<rect x="281" y="498" width="8" height="15" rx="1" fill="{green}"/>')
+    svg.append(text(right, 511, "UTF-8   │   github.com/elielalaw1", muted, size=14, align="end"))
+    svg.extend(("</g>", "</svg>"))
     return "\n".join(svg) + "\n"
 
 
@@ -118,7 +148,7 @@ def main():
     sunday = today - timedelta(days=(today.weekday() + 1) % 7)
     start = sunday - timedelta(weeks=WEEKS - 1)
     levels = public_levels(start, today)
-    portrait = base64.b64encode((MEDIA / "badge-portrait.png").read_bytes()).decode("ascii")
+    portrait = (MEDIA / "badge-portrait.txt").read_text(encoding="utf-8").splitlines()
     for mode, theme in THEMES.items():
         (MEDIA / f"terminal-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
 

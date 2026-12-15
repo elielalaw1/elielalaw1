@@ -1,200 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="516" viewBox="0 0 1080 516" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">
 <title id="title">Eli El-Alawi · Terminal Profile</title>
-<desc id="description">Interaction Design master’s student at Malmö University and Founding Engineer and UX Lead at LikeLab. Pixel portrait and public GitHub activity for the last 24 weeks.</desc>
-<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-<rect x="1" y="1" width="1078" height="514" rx="12" fill="#171b17" stroke="#4c5847" stroke-width="2"/>
-<path d="M13 2h1054q11 0 11 11v38H2V13Q2 2 13 2Z" fill="#212820"/>
-<path d="M2 51h1076" stroke="#4c5847"/>
-<circle cx="27" cy="27" r="5" fill="#edae88"/>
-<circle cx="46" cy="27" r="5" fill="#b9c3ac"/>
-<circle cx="65" cy="27" r="5" fill="#d9f99a"/>
-<text x="89" y="33" fill="#f3eddb" font-size="17" font-weight="700">eli@github · ~/profile</text>
-<text x="895" y="33" fill="#b9c3ac" font-size="17" font-weight="400">MALMÖ, SWEDEN</text>
-<rect x="38" y="86" width="244" height="248" fill="#1e251e" stroke="#4c5847"/>
-<image x="45" y="93" width="230" height="230" image-rendering="pixelated" href="data:image/png;base64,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"/>
-<text x="318" y="105" fill="#d9f99a" font-size="21" font-weight="700">$ whoami</text>
-<text x="315" y="165" fill="#f3eddb" font-size="53" font-weight="800">Eli El-Alawi</text>
-<path d="M318 184h721" stroke="#4c5847"/>
-<text x="318" y="220" fill="#edae88" font-size="17" font-weight="700">STUDY</text>
-<text x="433" y="220" fill="#f3eddb" font-size="20" font-weight="400">Interaction Design MA · Malmö University</text>
-<text x="318" y="254" fill="#edae88" font-size="17" font-weight="700">WORK</text>
-<text x="433" y="254" fill="#f3eddb" font-size="20" font-weight="400">Founding Engineer &amp; UX Lead · LikeLab</text>
-<text x="318" y="288" fill="#edae88" font-size="17" font-weight="700">STACK</text>
-<text x="433" y="288" fill="#f3eddb" font-size="20" font-weight="400">TypeScript · React Native · SwiftUI · Arduino</text>
-<text x="318" y="322" fill="#edae88" font-size="17" font-weight="700">FOCUS</text>
-<text x="433" y="322" fill="#f3eddb" font-size="20" font-weight="400">Wearables · Sports tech · Sensor data</text>
-<path d="M38 365h1001" stroke="#4c5847"/>
-<text x="38" y="410" fill="#d9f99a" font-size="18" font-weight="700">PUBLIC ACTIVITY</text>
-<text x="38" y="439" fill="#b9c3ac" font-size="17" font-weight="400">Last 24 weeks</text>
-<g shape-rendering="crispEdges">
-<rect x="318" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="318" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="348" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="378" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="408" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="438" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="468" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="498" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="528" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="558" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="588" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="618" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="648" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="678" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="415" width="26" height="12" fill="#83ad54"/>
-<rect x="708" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="708" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="738" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="768" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="431" width="26" height="12" fill="#c3eb7e"/>
-<rect x="798" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="798" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="828" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="858" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="858" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="858" y="415" width="26" height="12" fill="#3e5637"/>
-<rect x="858" y="431" width="26" height="12" fill="#c3eb7e"/>
-<rect x="858" y="447" width="26" height="12" fill="#557e42"/>
-<rect x="858" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="858" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="888" y="463" width="26" height="12" fill="#c3eb7e"/>
-<rect x="888" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="447" width="26" height="12" fill="#c3eb7e"/>
-<rect x="918" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="918" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="948" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="415" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="978" y="479" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="383" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="399" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="415" width="26" height="12" fill="#c3eb7e"/>
-<rect x="1008" y="431" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="447" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="463" width="26" height="12" fill="#2b3629"/>
-<rect x="1008" y="479" width="26" height="12" fill="#2b3629"/>
+<desc id="description">ASCII portrait of Eli El-Alawi. Engineer and Designer, Interaction Design master’s student at Malmö University, and an overview of public GitHub activity over 24 weeks.</desc>
+<g font-family="Menlo, Monaco, Consolas, monospace">
+<rect x="1" y="1" width="1078" height="526" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M14 2h1052q12 0 12 12v28H2V14Q2 2 14 2Z" fill="#161b22"/>
+<path d="M14 526h1052q12 0 12-12v-28H2v28q0 12 12 12Z" fill="#161b22"/>
+<path d="M2 42h1076 M2 486h1076 M416 61v404" fill="none" stroke="#30363d"/>
+<circle cx="23" cy="22" r="5.5" fill="#ff6058"/>
+<circle cx="42" cy="22" r="5.5" fill="#ffbf3e"/>
+<circle cx="61" cy="22" r="5.5" fill="#2acb52"/>
+<text x="540" y="27" fill="#9da8b5" font-size="15" font-weight="400" text-anchor="middle">eli@elielalaw1 · ~/profile · zsh</text>
+<circle cx="988" cy="22" r="3" fill="#78d98d"/>
+<text x="1047" y="27" fill="#9da8b5" font-size="14" font-weight="400" text-anchor="end">public</text>
+<g xml:space="preserve" fill="#c5d4dd" font-size="11.5" font-weight="600">
+<text x="152.48" y="82.65">.:+--++---:.</text>
+<text x="131.72" y="93.30">,:*oxooo*******-:.</text>
+<text x="117.88" y="103.95">.-**********++++**---.</text>
+<text x="110.96" y="114.60">,o*+**+++++++----+++++*.</text>
+<text x="104.04" y="125.25">,**++*+*+*******+----+++-</text>
+<text x="104.04" y="135.90">++++-++*oxx%%%%%xo+----:+:</text>
+<text x="97.12" y="146.55">.+-+--+*ox%%%%%%%%%xxo---:-</text>
+<text x="97.12" y="157.20">,+---+oxxxxxx%%%%%%%%xo+--:-.</text>
+<text x="97.12" y="167.85">:+--+*ooxxxx%%%%%%%%%xx+-::-:</text>
+<text x="97.12" y="178.50">,+--+*ooxxxxx%%%%%%%%%x*-::-+</text>
+<text x="104.04" y="189.15">+--+ooooooooxxxxo**o***+--*,</text>
+<text x="97.12" y="199.80">.**+*++*+++++++++---+----*o,</text>
+<text x="97.12" y="210.45">:xo**+++------*x+-----++-o+</text>
+<text x="97.12" y="221.10">:xo***++**++++x#x++++****x.</text>
+<text x="97.12" y="231.75">.oxooo******+ox%%x**ooox%o</text>
+<text x="104.04" y="242.40">,ooooooooo**ooxxxooooxxx-</text>
+<text x="110.96" y="253.05">+*****oo***++**ooo**ooo+</text>
+<text x="110.96" y="263.70">,o*****o*++**ooooooooo+o-</text>
+<text x="117.88" y="274.35">,**o**ooo**oxxxxxxxoo+*o-.</text>
+<text x="124.80" y="285.00">.-%x***oo****oxxxxo*+*oox+,,,::-++-:,..</text>
+<text x="131.72" y="295.65">.x#o***ooooxxxxxooo+*ooxoo*+-+*o*+-:,.</text>
+<text x="117.88" y="306.30">.:-****+++**o***++ox*+****+*+-+o**+-::,.</text>
+<text x="83.28" y="316.95">.,-+oxo*++++*+----:--+oxx++++*+*+-+**+++-:,,.</text>
+<text x="69.44" y="327.60">,+oooxxo++-++:+**++++**oox*++++***+-+++++-:::,.</text>
+<text x="55.60" y="338.25">,-****++**+-:----+*****ooooo++++++++--++-++-:::,.</text>
+<text x="48.68" y="348.90">,-+++++----+-------+****oooo*-+++++++--++-+-:::,,.</text>
+<text x="41.76" y="359.55">.::-+++++--:--------+**ooooo**-:-+++++--+----::,,,.</text>
+<text x="41.76" y="370.20">,::-++-------------:***ooooooo-::::-----+----:,,,..</text>
+<text x="34.84" y="380.85">.,:::-+------:-+---::-ooooxxxx*--::------+-:--:,,,..</text>
+<text x="27.92" y="391.50">..,:::---------::---:::-ox%%%xo---:-------+-:--,,,,..</text>
+<text x="27.92" y="402.15">..,,::----------::---:-:+xx%%%*---:-------+-::-,,,,..</text>
+<text x="34.84" y="412.80">..,,:::::::-:::::::::::-oxxxo:-:::-::::::--:::,....</text>
+<text x="34.84" y="423.45">..,,,,,,:,,::::,,,,:,:,:*o**-:::,:::::,::::,,,,....</text>
+<text x="34.84" y="434.10">....,,,,,,,,,,,,,,,,,,,,----,,,,,,,,,,,,,,,,,,....</text>
+<text x="41.76" y="444.75">......................,:::,.....................</text>
+<text x="62.52" y="455.40">..&#160;&#160;......................................</text>
 </g>
+<text x="441" y="84" fill="#a7d7ff" font-size="22" font-weight="700" text-anchor="start">eli@elielalaw1</text>
+<path d="M650 77H1047" stroke="#30363d"/>
+<text x="441" y="117" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Name</text>
+<path d="M496.8 112H909.2" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="117" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">Eli El-Alawi</text>
+<text x="441" y="143" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Study</text>
+<path d="M507.5 138H618.0" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="143" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">Interaction Design MA · Malmö University</text>
+<text x="441" y="169" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Role</text>
+<path d="M496.8 164H815.6" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="169" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">Engineer and Designer</text>
+<text x="441" y="195" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Based in</text>
+<path d="M539.6 190H898.8" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="195" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">Malmö, Sweden</text>
+<text x="441" y="221" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Interests</text>
+<path d="M550.3 216H649.2" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="221" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">Wearables · Sports tech · Sensor data</text>
+<text x="441" y="269" fill="#d2afff" font-size="20" font-weight="700" text-anchor="start">Public activity</text>
+<path d="M631 263H1047" stroke="#30363d"/>
+<text x="441" y="305" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Last 24 weeks</text>
+<path d="M604 311H1047" stroke="#30363d"/>
+<rect x="604.0" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="622.6" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="641.2" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="659.8" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="678.4" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="697.0" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="715.6" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="734.2" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="752.8" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="771.4" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="790.0" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="808.6" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="827.2" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="845.8" y="305" width="12" height="6" rx="1.5" fill="#78d98d"/>
+<rect x="864.4" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="883.0" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="901.6" y="304" width="12" height="7" rx="1.5" fill="#78d98d"/>
+<rect x="920.2" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="938.8" y="301" width="12" height="10" rx="1.5" fill="#65aaf2"/>
+<rect x="957.4" y="304" width="12" height="7" rx="1.5" fill="#78d98d"/>
+<rect x="976.0" y="304" width="12" height="7" rx="1.5" fill="#78d98d"/>
+<rect x="994.6" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="1013.2" y="308" width="12" height="3" rx="1.5" fill="#303943"/>
+<rect x="1031.8" y="304" width="12" height="7" rx="1.5" fill="#78d98d"/>
+<text x="441" y="344" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Stack</text>
+<path d="M507.5 339H566.0" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="344" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">TypeScript · React Native · SwiftUI · Arduino</text>
+<text x="441" y="395" fill="#d2afff" font-size="20" font-weight="700" text-anchor="start">Contact</text>
+<path d="M535 389H1047" stroke="#30363d"/>
+<text x="441" y="425" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">Portfolio</text>
+<path d="M550.3 420H826.0" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="425" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">elielalaw1.github.io</text>
+<text x="441" y="451" fill="#ffaf72" font-size="17" font-weight="400" text-anchor="start">LinkedIn</text>
+<path d="M539.6 446H742.8" stroke="#30363d" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="451" fill="#a7d7ff" font-size="17" font-weight="400" text-anchor="end">linkedin.com/in/eli-el-alawi</text>
+<rect x="17" y="494" width="77" height="24" rx="4" fill="#78d98d"/>
+<text x="55" y="511" fill="#0d1117" font-size="15" font-weight="700" text-anchor="middle">main</text>
+<text x="111" y="511" fill="#a7d7ff" font-size="15" font-weight="400" text-anchor="start">eli@elielalaw1:~$</text>
+<rect x="281" y="498" width="8" height="15" rx="1" fill="#78d98d"/>
+<text x="1047" y="511" fill="#9da8b5" font-size="14" font-weight="400" text-anchor="end">UTF-8   │   github.com/elielalaw1</text>
 </g>
 </svg>
