@@ -112,7 +112,7 @@ def render(theme, portrait, start, levels):
     svg.append(f'<path d="M650 77H{right}" stroke="{edge}"/>')
     fields = (
         ("Name", "Eli El-Alawi"),
-        ("Study", "Interaction Design MA · Malmö University"),
+        ("Study", "Interaction Design MSc · Malmö University"),
         ("Role", "Engineer and Designer"),
         ("Based in", "Malmö, Sweden"),
         ("Interests", "Wearables · Sports tech · Sensor data"),
