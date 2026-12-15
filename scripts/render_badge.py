@@ -2,6 +2,8 @@
 from datetime import date, datetime, timedelta, timezone
 from html import escape
 from html.parser import HTMLParser
+from itertools import groupby
+import json
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -12,13 +14,15 @@ WEEKS = 24
 THEMES = {
     "dark": {
         "bg": "#0d1117", "bar": "#161b22", "edge": "#30363d",
-        "text": "#e6edf3", "muted": "#9da8b5", "portrait": "#c5d4dd",
+        "text": "#e6edf3", "muted": "#9da8b5",
+        "portrait": ("#73879a", "#b3c5d5", "#e2edf0", "#a48d88", "#d9b8a5", "#f7deca"),
         "lime": "#78d98d", "peach": "#ffaf72", "sky": "#a7d7ff", "violet": "#d2afff",
         "bars": ("#303943", "#487750", "#78d98d", "#65aaf2", "#a4caff"),
     },
     "light": {
         "bg": "#f8fafc", "bar": "#edf1f5", "edge": "#b2beca",
-        "text": "#202833", "muted": "#526271", "portrait": "#33495d",
+        "text": "#202833", "muted": "#526271",
+        "portrait": ("#526778", "#405468", "#293e52", "#926457", "#885343", "#704132"),
         "lime": "#216e39", "peach": "#8f461d", "sky": "#145484", "violet": "#664498",
         "bars": ("#c1ccd6", "#7aa787", "#307c4c", "#2575b9", "#1a5284"),
     },
@@ -70,9 +74,45 @@ def render(theme, portrait, start, levels):
     )
     left, right = 441, 1047
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">',
         '<title id="title">Eli El-Alawi · Terminal Profile</title>',
         '<desc id="description">ASCII portrait of Eli El-Alawi. Engineer and Designer, Interaction Design master’s student at Malmö University, and an overview of public GitHub activity over 24 weeks.</desc>',
+        '<style>.portrait-sweep{opacity:0}'
+        '@media (prefers-reduced-motion:no-preference){'
+        '.portrait-sweep{animation:portrait-sweep 1.65s cubic-bezier(.22,.62,.34,1) .18s both}'
+        '@keyframes portrait-sweep{'
+        '0%{transform:translateY(0);opacity:0}'
+        '12%{opacity:.9}'
+        '78%{opacity:.85}'
+        '100%{transform:translateY(442px);opacity:0}}}</style>',
+        '<defs>',
+        f'<linearGradient id="scan-light" x1="0%" x2="0%" y1="0%" y2="100%">'
+        f'<stop offset="0" stop-color="{blue}" stop-opacity="0"/>'
+        f'<stop offset=".58" stop-color="{blue}" stop-opacity=".12"/>'
+        f'<stop offset=".8" stop-color="{blue}" stop-opacity=".9"/>'
+        f'<stop offset="1" stop-color="{blue}" stop-opacity="0"/>'
+        '</linearGradient>',
+        '<g id="portrait-glyphs" font-family="Menlo, Monaco, Consolas, monospace" '
+        'font-size="8.75" font-weight="700" xml:space="preserve">',
+    ]
+    for row_index, (glyphs, colours) in enumerate(portrait):
+        y = 69 + 7.72 * row_index
+        pairs = zip(glyphs, colours, strict=True)
+        column = 0
+        for tone, group in groupby(pairs, key=lambda pair: pair[1]):
+            run = "".join(glyph for glyph, _ in group)
+            leading = len(run) - len(run.lstrip())
+            visible = run.strip()
+            if visible:
+                x = 25 + 5.27 * (column + leading)
+                encoded = escape(visible).replace(" ", "&#160;")
+                svg.append(f'<text x="{x:.2f}" y="{y:.2f}" fill="{art[int(tone)]}">{encoded}</text>')
+            column += len(run)
+    svg.extend([
+        '</g>',
+        '<mask id="portrait-mask" style="mask-type:alpha" maskUnits="userSpaceOnUse" '
+        'x="20" y="59" width="370" height="407"><use xlink:href="#portrait-glyphs"/></mask>',
+        '</defs>',
         '<g font-family="Menlo, Monaco, Consolas, monospace">',
         f'<rect x="1" y="1" width="1078" height="526" rx="13" fill="{bg}" stroke="{edge}" stroke-width="2"/>',
         f'<path d="M14 2h1052q12 0 12 12v28H2V14Q2 2 14 2Z" fill="{bar}"/>',
@@ -84,16 +124,11 @@ def render(theme, portrait, start, levels):
         text(540, 27, "eli@elielalaw1 · ~/profile · zsh", muted, size=15, align="middle"),
         f'<circle cx="988" cy="22" r="3" fill="{green}"/>',
         text(1047, 27, "public", muted, size=14, align="end"),
-        f'<g xml:space="preserve" fill="{art}" font-size="11.5" font-weight="600">',
-    ]
-    for index, row in enumerate(portrait):
-        visible = row.lstrip()
-        if not visible:
-            continue
-        x = 21 + 6.92 * (len(row) - len(visible))
-        glyphs = escape(visible).replace(" ", "&#160;")
-        svg.append(f'<text x="{x:.2f}" y="{72 + 10.65 * index:.2f}">{glyphs}</text>')
-    svg.append("</g>")
+        '<use xlink:href="#portrait-glyphs"/>',
+        '<g mask="url(#portrait-mask)">'
+        '<rect class="portrait-sweep" opacity="0" x="20" y="32" width="370" height="64" fill="url(#scan-light)"/>'
+        '</g>',
+    ])
 
     def divider(title, y):
         line_start = left + 12 * len(title) + 10
@@ -148,9 +183,9 @@ def main():
     sunday = today - timedelta(days=(today.weekday() + 1) % 7)
     start = sunday - timedelta(weeks=WEEKS - 1)
     levels = public_levels(start, today)
-    portrait = (MEDIA / "badge-portrait.txt").read_text(encoding="utf-8").splitlines()
+    portrait = json.loads((MEDIA / "badge-portrait-detail.json").read_text(encoding="utf-8"))
     for mode, theme in THEMES.items():
-        (MEDIA / f"profile-ascii-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
+        (MEDIA / f"profile-portrait-{mode}.svg").write_text(render(theme, portrait, start, levels), encoding="utf-8")
 
 
 if __name__ == "__main__":

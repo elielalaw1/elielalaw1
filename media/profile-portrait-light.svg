@@ -1,0 +1,595 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="528" viewBox="0 0 1080 528" role="img" aria-labelledby="title description">
+<title id="title">Eli El-Alawi · Terminal Profile</title>
+<desc id="description">ASCII portrait of Eli El-Alawi. Engineer and Designer, Interaction Design master’s student at Malmö University, and an overview of public GitHub activity over 24 weeks.</desc>
+<style>.portrait-sweep{opacity:0}@media (prefers-reduced-motion:no-preference){.portrait-sweep{animation:portrait-sweep 1.65s cubic-bezier(.22,.62,.34,1) .18s both}@keyframes portrait-sweep{0%{transform:translateY(0);opacity:0}12%{opacity:.9}78%{opacity:.85}100%{transform:translateY(442px);opacity:0}}}</style>
+<defs>
+<linearGradient id="scan-light" x1="0%" x2="0%" y1="0%" y2="100%"><stop offset="0" stop-color="#145484" stop-opacity="0"/><stop offset=".58" stop-color="#145484" stop-opacity=".12"/><stop offset=".8" stop-color="#145484" stop-opacity=".9"/><stop offset="1" stop-color="#145484" stop-opacity="0"/></linearGradient>
+<g id="portrait-glyphs" font-family="Menlo, Monaco, Consolas, monospace" font-size="8.75" font-weight="700" xml:space="preserve">
+<text x="151.48" y="84.44" fill="#405468">,</text>
+<text x="156.75" y="84.44" fill="#704132">+</text>
+<text x="162.02" y="84.44" fill="#293e52">*</text>
+<text x="167.29" y="84.44" fill="#405468">-:-*</text>
+<text x="188.37" y="84.44" fill="#293e52">o*</text>
+<text x="198.91" y="84.44" fill="#405468">+++</text>
+<text x="214.72" y="84.44" fill="#293e52">+-</text>
+<text x="225.26" y="84.44" fill="#704132">:.</text>
+<text x="130.40" y="92.16" fill="#526778">.,</text>
+<text x="140.94" y="92.16" fill="#405468">+</text>
+<text x="146.21" y="92.16" fill="#293e52">x%%x</text>
+<text x="167.29" y="92.16" fill="#405468">oo</text>
+<text x="177.83" y="92.16" fill="#293e52">x</text>
+<text x="183.10" y="92.16" fill="#405468">oo**+++**--:.</text>
+<text x="114.59" y="99.88" fill="#526778">.</text>
+<text x="119.86" y="99.88" fill="#405468">:+o</text>
+<text x="135.67" y="99.88" fill="#293e52">xxxxx</text>
+<text x="162.02" y="99.88" fill="#405468">o*oo+**++*+++*+</text>
+<text x="241.07" y="99.88" fill="#526778">,,:</text>
+<text x="256.88" y="99.88" fill="#405468">:</text>
+<text x="109.32" y="107.60" fill="#405468">,*o*+++oo***oo</text>
+<text x="183.10" y="107.60" fill="#293e52">x</text>
+<text x="188.37" y="107.60" fill="#405468">*+++</text>
+<text x="209.45" y="107.60" fill="#526778">----</text>
+<text x="230.53" y="107.60" fill="#405468">+*+</text>
+<text x="246.34" y="107.60" fill="#526778">-::</text>
+<text x="262.15" y="107.60" fill="#405468">-</text>
+<text x="267.42" y="107.60" fill="#885343">:</text>
+<text x="98.78" y="115.32" fill="#405468">.</text>
+<text x="104.05" y="115.32" fill="#293e52">*</text>
+<text x="109.32" y="115.32" fill="#405468">**+++++++-</text>
+<text x="162.02" y="115.32" fill="#526778">----</text>
+<text x="183.10" y="115.32" fill="#405468">++</text>
+<text x="193.64" y="115.32" fill="#526778">--:::---</text>
+<text x="235.80" y="115.32" fill="#405468">++++</text>
+<text x="256.88" y="115.32" fill="#526778">-:</text>
+<text x="267.42" y="115.32" fill="#405468">+</text>
+<text x="272.69" y="115.32" fill="#704132">o.</text>
+<text x="93.51" y="123.04" fill="#293e52">,o</text>
+<text x="104.05" y="123.04" fill="#405468">o*+-+o*++</text>
+<text x="151.48" y="123.04" fill="#526778">--::-::-:::::,:</text>
+<text x="230.53" y="123.04" fill="#405468">-+</text>
+<text x="241.07" y="123.04" fill="#526778">::-</text>
+<text x="256.88" y="123.04" fill="#405468">++</text>
+<text x="267.42" y="123.04" fill="#526778">-</text>
+<text x="272.69" y="123.04" fill="#885343">++</text>
+<text x="88.24" y="130.76" fill="#293e52">.*</text>
+<text x="98.78" y="130.76" fill="#405468">*+</text>
+<text x="109.32" y="130.76" fill="#526778">---</text>
+<text x="125.13" y="130.76" fill="#405468">*++++</text>
+<text x="151.48" y="130.76" fill="#526778">---</text>
+<text x="167.29" y="130.76" fill="#405468">-</text>
+<text x="172.56" y="130.76" fill="#526778">--------::,:::-::---</text>
+<text x="277.96" y="130.76" fill="#405468">-</text>
+<text x="283.23" y="130.76" fill="#526778">,</text>
+<text x="88.24" y="138.48" fill="#293e52">+</text>
+<text x="93.51" y="138.48" fill="#526778">-</text>
+<text x="98.78" y="138.48" fill="#405468">*+</text>
+<text x="109.32" y="138.48" fill="#526778">::----</text>
+<text x="140.94" y="138.48" fill="#405468">+-</text>
+<text x="151.48" y="138.48" fill="#885343">*ooooooo</text>
+<text x="193.64" y="138.48" fill="#704132">xxx</text>
+<text x="209.45" y="138.48" fill="#885343">oo+</text>
+<text x="225.26" y="138.48" fill="#926457">-</text>
+<text x="230.53" y="138.48" fill="#526778">,,,:::::,-</text>
+<text x="283.23" y="138.48" fill="#405468">+,</text>
+<text x="82.97" y="146.20" fill="#405468">:</text>
+<text x="88.24" y="146.20" fill="#526778">-:---:::--</text>
+<text x="140.94" y="146.20" fill="#885343">++o</text>
+<text x="156.75" y="146.20" fill="#704132">#####@@@@@#%x</text>
+<text x="225.26" y="146.20" fill="#885343">o+</text>
+<text x="235.80" y="146.20" fill="#926457">-</text>
+<text x="241.07" y="146.20" fill="#526778">:,,,:,,,:</text>
+<text x="288.50" y="146.20" fill="#405468">+</text>
+<text x="82.97" y="153.92" fill="#405468">-</text>
+<text x="88.24" y="153.92" fill="#526778">-:--:::---</text>
+<text x="140.94" y="153.92" fill="#885343">+*</text>
+<text x="151.48" y="153.92" fill="#704132">x##@@@@@@@@@@##%x</text>
+<text x="241.07" y="153.92" fill="#885343">*+</text>
+<text x="251.61" y="153.92" fill="#926457">-</text>
+<text x="256.88" y="153.92" fill="#526778">,,::,,:</text>
+<text x="293.77" y="153.92" fill="#405468">,</text>
+<text x="82.97" y="161.64" fill="#405468">-</text>
+<text x="88.24" y="161.64" fill="#526778">-:::::::</text>
+<text x="130.40" y="161.64" fill="#405468">+</text>
+<text x="135.67" y="161.64" fill="#885343">*o</text>
+<text x="146.21" y="161.64" fill="#704132">x%######@@@@@@@##%%%x</text>
+<text x="256.88" y="161.64" fill="#885343">+</text>
+<text x="262.15" y="161.64" fill="#526778">::::,,:</text>
+<text x="77.70" y="169.36" fill="#526778">.-::::::-</text>
+<text x="125.13" y="169.36" fill="#885343">*o</text>
+<text x="135.67" y="169.36" fill="#704132">xxx%%%%##############%%x</text>
+<text x="262.15" y="169.36" fill="#885343">+</text>
+<text x="267.42" y="169.36" fill="#526778">:::,,,</text>
+<text x="299.04" y="169.36" fill="#885343">-</text>
+<text x="77.70" y="177.08" fill="#526778">.-:::::-</text>
+<text x="119.86" y="177.08" fill="#885343">*o</text>
+<text x="130.40" y="177.08" fill="#704132">xxxxxx%%%#############%%x</text>
+<text x="262.15" y="177.08" fill="#885343">o</text>
+<text x="267.42" y="177.08" fill="#526778">:,,,,,-</text>
+<text x="304.31" y="177.08" fill="#885343">+</text>
+<text x="77.70" y="184.80" fill="#405468">,</text>
+<text x="82.97" y="184.80" fill="#526778">-::::--</text>
+<text x="119.86" y="184.80" fill="#885343">*o</text>
+<text x="130.40" y="184.80" fill="#704132">oxxx%%%%######@@@@#####%%</text>
+<text x="262.15" y="184.80" fill="#885343">*</text>
+<text x="267.42" y="184.80" fill="#526778">:,,,.,,</text>
+<text x="304.31" y="184.80" fill="#405468">+.</text>
+<text x="77.70" y="192.52" fill="#405468">.</text>
+<text x="82.97" y="192.52" fill="#526778">-:::::-</text>
+<text x="119.86" y="192.52" fill="#885343">+oo</text>
+<text x="135.67" y="192.52" fill="#704132">xxxx%%%%##############%%</text>
+<text x="262.15" y="192.52" fill="#885343">o</text>
+<text x="267.42" y="192.52" fill="#526778">:,,,..:</text>
+<text x="304.31" y="192.52" fill="#405468">*,</text>
+<text x="82.97" y="200.24" fill="#405468">-</text>
+<text x="88.24" y="200.24" fill="#526778">-::::-</text>
+<text x="119.86" y="200.24" fill="#885343">*oo</text>
+<text x="135.67" y="200.24" fill="#704132">x%%%%x%%%%#######%%%%##%%</text>
+<text x="267.42" y="200.24" fill="#885343">*</text>
+<text x="272.69" y="200.24" fill="#526778">:,,,,</text>
+<text x="299.04" y="200.24" fill="#405468">-o,</text>
+<text x="82.97" y="207.96" fill="#405468">,</text>
+<text x="88.24" y="207.96" fill="#526778">-::::</text>
+<text x="114.59" y="207.96" fill="#885343">*oo</text>
+<text x="130.40" y="207.96" fill="#704132">xxxx</text>
+<text x="151.48" y="207.96" fill="#885343">ooooo</text>
+<text x="177.83" y="207.96" fill="#704132">oxx%%%x</text>
+<text x="214.72" y="207.96" fill="#885343">o**+***+++</text>
+<text x="267.42" y="207.96" fill="#926457">-</text>
+<text x="272.69" y="207.96" fill="#526778">--:::</text>
+<text x="299.04" y="207.96" fill="#405468">*:</text>
+<text x="82.97" y="215.68" fill="#405468">,+-</text>
+<text x="98.78" y="215.68" fill="#526778">:-</text>
+<text x="109.32" y="215.68" fill="#405468">+*+</text>
+<text x="125.13" y="215.68" fill="#885343">+</text>
+<text x="130.40" y="215.68" fill="#405468">+++</text>
+<text x="146.21" y="215.68" fill="#526778">--</text>
+<text x="156.75" y="215.68" fill="#405468">++</text>
+<text x="167.29" y="215.68" fill="#526778">--</text>
+<text x="177.83" y="215.68" fill="#405468">++</text>
+<text x="188.37" y="215.68" fill="#885343">+++</text>
+<text x="204.18" y="215.68" fill="#405468">+</text>
+<text x="209.45" y="215.68" fill="#526778">-::::---:::::-</text>
+<text x="283.23" y="215.68" fill="#885343">*oo</text>
+<text x="299.04" y="215.68" fill="#405468">-</text>
+<text x="82.97" y="223.40" fill="#293e52">*</text>
+<text x="88.24" y="223.40" fill="#885343">oo+</text>
+<text x="104.05" y="223.40" fill="#405468">+*+</text>
+<text x="119.86" y="223.40" fill="#526778">-:-</text>
+<text x="135.67" y="223.40" fill="#405468">+</text>
+<text x="140.94" y="223.40" fill="#526778">--::::::::</text>
+<text x="193.64" y="223.40" fill="#926457">-</text>
+<text x="198.91" y="223.40" fill="#885343">+</text>
+<text x="204.18" y="223.40" fill="#526778">-:,:,,,::::::,</text>
+<text x="277.96" y="223.40" fill="#926457">-</text>
+<text x="283.23" y="223.40" fill="#704132">o</text>
+<text x="288.50" y="223.40" fill="#885343">o+</text>
+<text x="77.70" y="231.12" fill="#293e52">.#</text>
+<text x="88.24" y="231.12" fill="#704132">x</text>
+<text x="93.51" y="231.12" fill="#885343">*o*</text>
+<text x="109.32" y="231.12" fill="#526778">-</text>
+<text x="114.59" y="231.12" fill="#885343">+</text>
+<text x="119.86" y="231.12" fill="#405468">+</text>
+<text x="125.13" y="231.12" fill="#526778">-::::::::::::</text>
+<text x="193.64" y="231.12" fill="#885343">*</text>
+<text x="198.91" y="231.12" fill="#704132">#x</text>
+<text x="209.45" y="231.12" fill="#526778">-:::,,,::</text>
+<text x="256.88" y="231.12" fill="#926457">---</text>
+<text x="272.69" y="231.12" fill="#526778">:</text>
+<text x="277.96" y="231.12" fill="#926457">-</text>
+<text x="283.23" y="231.12" fill="#704132">x</text>
+<text x="288.50" y="231.12" fill="#885343">o</text>
+<text x="293.77" y="231.12" fill="#704132">,</text>
+<text x="77.70" y="238.84" fill="#704132">.</text>
+<text x="82.97" y="238.84" fill="#293e52">x</text>
+<text x="88.24" y="238.84" fill="#704132">x</text>
+<text x="93.51" y="238.84" fill="#885343">ooo</text>
+<text x="109.32" y="238.84" fill="#926457">-</text>
+<text x="114.59" y="238.84" fill="#885343">**</text>
+<text x="125.13" y="238.84" fill="#526778">-</text>
+<text x="130.40" y="238.84" fill="#926457">-</text>
+<text x="135.67" y="238.84" fill="#526778">-:---:::::</text>
+<text x="188.37" y="238.84" fill="#926457">-</text>
+<text x="193.64" y="238.84" fill="#704132">x@@</text>
+<text x="209.45" y="238.84" fill="#885343">o</text>
+<text x="214.72" y="238.84" fill="#526778">-</text>
+<text x="219.99" y="238.84" fill="#926457">-</text>
+<text x="225.26" y="238.84" fill="#526778">::,:</text>
+<text x="246.34" y="238.84" fill="#926457">-</text>
+<text x="251.61" y="238.84" fill="#885343">++*+</text>
+<text x="272.69" y="238.84" fill="#526778">:</text>
+<text x="277.96" y="238.84" fill="#885343">+</text>
+<text x="283.23" y="238.84" fill="#704132">x*</text>
+<text x="77.70" y="246.56" fill="#704132">.</text>
+<text x="82.97" y="246.56" fill="#293e52">%</text>
+<text x="88.24" y="246.56" fill="#704132">#x</text>
+<text x="98.78" y="246.56" fill="#885343">o**oo</text>
+<text x="125.13" y="246.56" fill="#926457">-</text>
+<text x="130.40" y="246.56" fill="#885343">+++*+++++</text>
+<text x="177.83" y="246.56" fill="#526778">-:</text>
+<text x="188.37" y="246.56" fill="#885343">*</text>
+<text x="193.64" y="246.56" fill="#704132">%@@#</text>
+<text x="214.72" y="246.56" fill="#885343">*</text>
+<text x="219.99" y="246.56" fill="#926457">-</text>
+<text x="225.26" y="246.56" fill="#885343">++++****+*</text>
+<text x="277.96" y="246.56" fill="#704132">ox,</text>
+<text x="82.97" y="254.28" fill="#405468">+</text>
+<text x="88.24" y="254.28" fill="#293e52">x</text>
+<text x="93.51" y="254.28" fill="#704132">%o</text>
+<text x="104.05" y="254.28" fill="#885343">*ooo*+++*+**+</text>
+<text x="172.56" y="254.28" fill="#926457">-</text>
+<text x="177.83" y="254.28" fill="#526778">-</text>
+<text x="183.10" y="254.28" fill="#885343">+o</text>
+<text x="193.64" y="254.28" fill="#704132">%@@#%</text>
+<text x="219.99" y="254.28" fill="#885343">+++*****o</text>
+<text x="267.42" y="254.28" fill="#704132">%#%%</text>
+<text x="288.50" y="254.28" fill="#885343">.</text>
+<text x="82.97" y="262.00" fill="#293e52">.o%</text>
+<text x="98.78" y="262.00" fill="#704132">%</text>
+<text x="104.05" y="262.00" fill="#885343">oooooo*****+++*o</text>
+<text x="188.37" y="262.00" fill="#704132">x%#@@##</text>
+<text x="225.26" y="262.00" fill="#885343">o**o</text>
+<text x="246.34" y="262.00" fill="#704132">xx%%%%#</text>
+<text x="283.23" y="262.00" fill="#885343">o</text>
+<text x="88.24" y="269.72" fill="#293e52">,x</text>
+<text x="98.78" y="269.72" fill="#405468">o</text>
+<text x="104.05" y="269.72" fill="#885343">o</text>
+<text x="109.32" y="269.72" fill="#704132">x</text>
+<text x="114.59" y="269.72" fill="#885343">ooooooooo*****o</text>
+<text x="193.64" y="269.72" fill="#704132">x%%%xxx</text>
+<text x="230.53" y="269.72" fill="#885343">o**o</text>
+<text x="251.61" y="269.72" fill="#704132">xxxxxx</text>
+<text x="283.23" y="269.72" fill="#405468">-</text>
+<text x="93.51" y="277.44" fill="#885343">++</text>
+<text x="104.05" y="277.44" fill="#405468">*</text>
+<text x="109.32" y="277.44" fill="#885343">oo***oooo****++++****</text>
+<text x="219.99" y="277.44" fill="#704132">xxx</text>
+<text x="235.80" y="277.44" fill="#885343">o*+*</text>
+<text x="256.88" y="277.44" fill="#704132">xx</text>
+<text x="267.42" y="277.44" fill="#885343">oo</text>
+<text x="277.96" y="277.44" fill="#704132">x</text>
+<text x="283.23" y="277.44" fill="#405468">-</text>
+<text x="93.51" y="285.16" fill="#405468">,</text>
+<text x="98.78" y="285.16" fill="#293e52">x</text>
+<text x="104.05" y="285.16" fill="#405468">*+</text>
+<text x="114.59" y="285.16" fill="#526778">-</text>
+<text x="119.86" y="285.16" fill="#405468">+</text>
+<text x="125.13" y="285.16" fill="#885343">****o*++++*+--+*+*oo*++**</text>
+<text x="256.88" y="285.16" fill="#704132">xxo</text>
+<text x="272.69" y="285.16" fill="#885343">o</text>
+<text x="277.96" y="285.16" fill="#704132">xo</text>
+<text x="98.78" y="292.88" fill="#293e52">x</text>
+<text x="104.05" y="292.88" fill="#405468">*++</text>
+<text x="119.86" y="292.88" fill="#885343">+****oo*+</text>
+<text x="167.29" y="292.88" fill="#926457">--</text>
+<text x="177.83" y="292.88" fill="#885343">++**oo</text>
+<text x="209.45" y="292.88" fill="#704132">xoo</text>
+<text x="225.26" y="292.88" fill="#885343">*+o</text>
+<text x="241.07" y="292.88" fill="#704132">xxxx</text>
+<text x="262.15" y="292.88" fill="#885343">o</text>
+<text x="267.42" y="292.88" fill="#704132">x</text>
+<text x="272.69" y="292.88" fill="#885343">+</text>
+<text x="277.96" y="292.88" fill="#526778">:</text>
+<text x="283.23" y="292.88" fill="#704132">#*</text>
+<text x="98.78" y="300.60" fill="#704132">.o</text>
+<text x="109.32" y="300.60" fill="#885343">o</text>
+<text x="114.59" y="300.60" fill="#405468">*</text>
+<text x="119.86" y="300.60" fill="#885343">**+***</text>
+<text x="151.48" y="300.60" fill="#704132">xx</text>
+<text x="162.02" y="300.60" fill="#885343">oo*+*oo</text>
+<text x="198.91" y="300.60" fill="#704132">xx%%%x%#%%xx</text>
+<text x="262.15" y="300.60" fill="#885343">oo</text>
+<text x="272.69" y="300.60" fill="#526778">-,</text>
+<text x="283.23" y="300.60" fill="#885343">+</text>
+<text x="288.50" y="300.60" fill="#704132">%o</text>
+<text x="299.04" y="300.60" fill="#885343">.</text>
+<text x="109.32" y="308.32" fill="#885343">-</text>
+<text x="114.59" y="308.32" fill="#405468">+*</text>
+<text x="125.13" y="308.32" fill="#885343">o</text>
+<text x="130.40" y="308.32" fill="#704132">%</text>
+<text x="135.67" y="308.32" fill="#885343">***ooooo**oo</text>
+<text x="198.91" y="308.32" fill="#704132">xxxx%%%%%%xx</text>
+<text x="262.15" y="308.32" fill="#885343">o*</text>
+<text x="272.69" y="308.32" fill="#405468">+*+</text>
+<text x="288.50" y="308.32" fill="#885343">++</text>
+<text x="299.04" y="308.32" fill="#926457">-</text>
+<text x="304.31" y="308.32" fill="#885343">,</text>
+<text x="309.58" y="308.32" fill="#704132">.</text>
+<text x="114.59" y="316.04" fill="#526778">,</text>
+<text x="119.86" y="316.04" fill="#405468">+</text>
+<text x="125.13" y="316.04" fill="#704132">%</text>
+<text x="130.40" y="316.04" fill="#293e52">@</text>
+<text x="135.67" y="316.04" fill="#704132">x</text>
+<text x="140.94" y="316.04" fill="#885343">+***oooo***ooooo</text>
+<text x="225.26" y="316.04" fill="#704132">x%%%%x</text>
+<text x="256.88" y="316.04" fill="#885343">oo*</text>
+<text x="272.69" y="316.04" fill="#526778">-</text>
+<text x="277.96" y="316.04" fill="#405468">*o</text>
+<text x="288.50" y="316.04" fill="#293e52">x</text>
+<text x="293.77" y="316.04" fill="#405468">o</text>
+<text x="299.04" y="316.04" fill="#885343">o*</text>
+<text x="309.58" y="316.04" fill="#704132">x+</text>
+<text x="320.12" y="316.04" fill="#526778">.</text>
+<text x="341.20" y="316.04" fill="#405468">..,,,,..</text>
+<text x="119.86" y="323.76" fill="#526778">,</text>
+<text x="125.13" y="323.76" fill="#704132">x@</text>
+<text x="135.67" y="323.76" fill="#293e52">@</text>
+<text x="140.94" y="323.76" fill="#885343">o+*+*oo</text>
+<text x="177.83" y="323.76" fill="#704132">x</text>
+<text x="183.10" y="323.76" fill="#885343">o**+**o</text>
+<text x="219.99" y="323.76" fill="#704132">x%%%%%o</text>
+<text x="256.88" y="323.76" fill="#885343">*</text>
+<text x="262.15" y="323.76" fill="#704132">o</text>
+<text x="267.42" y="323.76" fill="#885343">*</text>
+<text x="272.69" y="323.76" fill="#526778">-</text>
+<text x="277.96" y="323.76" fill="#405468">++*</text>
+<text x="293.77" y="323.76" fill="#293e52">x%%%%%oo</text>
+<text x="335.93" y="323.76" fill="#405468">*+</text>
+<text x="346.47" y="323.76" fill="#526778">-::,</text>
+<text x="367.55" y="323.76" fill="#405468">,,</text>
+<text x="378.09" y="323.76" fill="#293e52">.</text>
+<text x="125.13" y="331.48" fill="#885343">*</text>
+<text x="130.40" y="331.48" fill="#704132">@</text>
+<text x="135.67" y="331.48" fill="#293e52">@@</text>
+<text x="146.21" y="331.48" fill="#405468">o</text>
+<text x="151.48" y="331.48" fill="#885343">+++*o</text>
+<text x="177.83" y="331.48" fill="#704132">xxxxxx%%%%%%x</text>
+<text x="246.34" y="331.48" fill="#885343">o*o</text>
+<text x="262.15" y="331.48" fill="#704132">%</text>
+<text x="267.42" y="331.48" fill="#885343">*</text>
+<text x="272.69" y="331.48" fill="#526778">-</text>
+<text x="277.96" y="331.48" fill="#405468">+***oooo**+</text>
+<text x="335.93" y="331.48" fill="#526778">-:::</text>
+<text x="357.01" y="331.48" fill="#405468">---,.</text>
+<text x="114.59" y="339.20" fill="#526778">.,</text>
+<text x="125.13" y="339.20" fill="#405468">+</text>
+<text x="130.40" y="339.20" fill="#293e52">%x</text>
+<text x="140.94" y="339.20" fill="#405468">o*</text>
+<text x="151.48" y="339.20" fill="#885343">+++++**oo</text>
+<text x="198.91" y="339.20" fill="#704132">xx</text>
+<text x="209.45" y="339.20" fill="#885343">oooo**++*</text>
+<text x="256.88" y="339.20" fill="#704132">x%</text>
+<text x="267.42" y="339.20" fill="#885343">+</text>
+<text x="272.69" y="339.20" fill="#526778">:</text>
+<text x="277.96" y="339.20" fill="#405468">+**++oo++*+</text>
+<text x="335.93" y="339.20" fill="#526778">-::</text>
+<text x="351.74" y="339.20" fill="#405468">-*+:,.</text>
+<text x="93.51" y="346.92" fill="#526778">.,</text>
+<text x="104.05" y="346.92" fill="#405468">:**+*</text>
+<text x="130.40" y="346.92" fill="#526778">-:--</text>
+<text x="151.48" y="346.92" fill="#405468">+</text>
+<text x="156.75" y="346.92" fill="#885343">+</text>
+<text x="162.02" y="346.92" fill="#926457">--</text>
+<text x="172.56" y="346.92" fill="#526778">-::-</text>
+<text x="193.64" y="346.92" fill="#885343">++</text>
+<text x="204.18" y="346.92" fill="#926457">-</text>
+<text x="209.45" y="346.92" fill="#526778">---</text>
+<text x="225.26" y="346.92" fill="#926457">-</text>
+<text x="230.53" y="346.92" fill="#526778">::</text>
+<text x="241.07" y="346.92" fill="#926457">-</text>
+<text x="246.34" y="346.92" fill="#885343">*</text>
+<text x="251.61" y="346.92" fill="#704132">x%x</text>
+<text x="267.42" y="346.92" fill="#526778">--</text>
+<text x="277.96" y="346.92" fill="#405468">+++</text>
+<text x="293.77" y="346.92" fill="#526778">-</text>
+<text x="299.04" y="346.92" fill="#405468">+*+</text>
+<text x="314.85" y="346.92" fill="#526778">-</text>
+<text x="320.12" y="346.92" fill="#405468">*+</text>
+<text x="330.66" y="346.92" fill="#526778">-::-</text>
+<text x="351.74" y="346.92" fill="#405468">*+-,,.</text>
+<text x="72.43" y="354.64" fill="#405468">,:</text>
+<text x="82.97" y="354.64" fill="#293e52">+ox%%x</text>
+<text x="114.59" y="354.64" fill="#405468">o*+</text>
+<text x="130.40" y="354.64" fill="#526778">-</text>
+<text x="135.67" y="354.64" fill="#405468">+</text>
+<text x="140.94" y="354.64" fill="#526778">--:</text>
+<text x="156.75" y="354.64" fill="#885343">+++</text>
+<text x="172.56" y="354.64" fill="#926457">-</text>
+<text x="177.83" y="354.64" fill="#526778">:,,,:,,,,::</text>
+<text x="235.80" y="354.64" fill="#926457">-</text>
+<text x="241.07" y="354.64" fill="#885343">o</text>
+<text x="246.34" y="354.64" fill="#704132">xx%</text>
+<text x="262.15" y="354.64" fill="#885343">o</text>
+<text x="267.42" y="354.64" fill="#526778">:----</text>
+<text x="293.77" y="354.64" fill="#405468">+++</text>
+<text x="309.58" y="354.64" fill="#526778">-</text>
+<text x="314.85" y="354.64" fill="#405468">++</text>
+<text x="325.39" y="354.64" fill="#526778">-::-</text>
+<text x="346.47" y="354.64" fill="#405468">**-</text>
+<text x="362.28" y="354.64" fill="#526778">:,</text>
+<text x="372.82" y="354.64" fill="#405468">,.</text>
+<text x="56.62" y="362.36" fill="#293e52">-*oxxxx%x</text>
+<text x="104.05" y="362.36" fill="#405468">o+</text>
+<text x="114.59" y="362.36" fill="#526778">--::---,</text>
+<text x="156.75" y="362.36" fill="#926457">-</text>
+<text x="162.02" y="362.36" fill="#885343">++++</text>
+<text x="183.10" y="362.36" fill="#526778">-::::::</text>
+<text x="219.99" y="362.36" fill="#926457">-</text>
+<text x="225.26" y="362.36" fill="#885343">+*o</text>
+<text x="241.07" y="362.36" fill="#704132">xxxx</text>
+<text x="262.15" y="362.36" fill="#885343">+</text>
+<text x="267.42" y="362.36" fill="#526778">:----</text>
+<text x="293.77" y="362.36" fill="#405468">+++++</text>
+<text x="320.12" y="362.36" fill="#526778">--::-</text>
+<text x="346.47" y="362.36" fill="#405468">++</text>
+<text x="357.01" y="362.36" fill="#526778">:,,</text>
+<text x="372.82" y="362.36" fill="#405468">,</text>
+<text x="378.09" y="362.36" fill="#526778">.</text>
+<text x="46.08" y="370.08" fill="#293e52">,*x</text>
+<text x="61.89" y="370.08" fill="#405468">*++*o</text>
+<text x="88.24" y="370.08" fill="#293e52">xx</text>
+<text x="98.78" y="370.08" fill="#405468">o*</text>
+<text x="109.32" y="370.08" fill="#526778">:::,,:-:,,</text>
+<text x="162.02" y="370.08" fill="#926457">-</text>
+<text x="167.29" y="370.08" fill="#885343">++++</text>
+<text x="188.37" y="370.08" fill="#926457">-</text>
+<text x="193.64" y="370.08" fill="#885343">++++**ooo</text>
+<text x="241.07" y="370.08" fill="#704132">xxx</text>
+<text x="256.88" y="370.08" fill="#885343">*</text>
+<text x="262.15" y="370.08" fill="#526778">::-:-</text>
+<text x="288.50" y="370.08" fill="#405468">+++++</text>
+<text x="314.85" y="370.08" fill="#526778">--:::</text>
+<text x="341.20" y="370.08" fill="#405468">+-</text>
+<text x="351.74" y="370.08" fill="#526778">-:,</text>
+<text x="367.55" y="370.08" fill="#405468">,</text>
+<text x="372.82" y="370.08" fill="#526778">..</text>
+<text x="35.54" y="377.80" fill="#405468">.:-+*++**++*</text>
+<text x="98.78" y="377.80" fill="#293e52">x</text>
+<text x="104.05" y="377.80" fill="#405468">o+</text>
+<text x="114.59" y="377.80" fill="#526778">-:,,,,:,,,</text>
+<text x="167.29" y="377.80" fill="#885343">++++++++***oo</text>
+<text x="235.80" y="377.80" fill="#704132">xxx</text>
+<text x="251.61" y="377.80" fill="#885343">o+</text>
+<text x="262.15" y="377.80" fill="#526778">:-----</text>
+<text x="293.77" y="377.80" fill="#405468">++</text>
+<text x="304.31" y="377.80" fill="#526778">-</text>
+<text x="309.58" y="377.80" fill="#405468">+</text>
+<text x="314.85" y="377.80" fill="#526778">-:::-</text>
+<text x="341.20" y="377.80" fill="#405468">+</text>
+<text x="346.47" y="377.80" fill="#526778">--,,,..</text>
+<text x="30.27" y="385.52" fill="#405468">.,,:-++++</text>
+<text x="77.70" y="385.52" fill="#526778">-:::-</text>
+<text x="104.05" y="385.52" fill="#405468">++</text>
+<text x="114.59" y="385.52" fill="#526778">-:,,,,,,,,:</text>
+<text x="172.56" y="385.52" fill="#885343">+**++++**oooooo+</text>
+<text x="256.88" y="385.52" fill="#926457">-</text>
+<text x="262.15" y="385.52" fill="#526778">:::------</text>
+<text x="309.58" y="385.52" fill="#405468">+</text>
+<text x="314.85" y="385.52" fill="#526778">-:::---:,,,..</text>
+<text x="30.27" y="393.24" fill="#526778">.</text>
+<text x="35.54" y="393.24" fill="#405468">,,:</text>
+<text x="51.35" y="393.24" fill="#526778">-----:::,,:::,,,,,,,,,::</text>
+<text x="177.83" y="393.24" fill="#885343">+**+****ooooo*+</text>
+<text x="256.88" y="393.24" fill="#526778">::--</text>
+<text x="277.96" y="393.24" fill="#405468">++</text>
+<text x="288.50" y="393.24" fill="#526778">--</text>
+<text x="299.04" y="393.24" fill="#405468">+</text>
+<text x="304.31" y="393.24" fill="#526778">---:,,--::,,,.</text>
+<text x="30.27" y="400.96" fill="#526778">..</text>
+<text x="40.81" y="400.96" fill="#405468">,:</text>
+<text x="51.35" y="400.96" fill="#526778">:----:::,,,,:,,,,,,,,,::</text>
+<text x="177.83" y="400.96" fill="#926457">-</text>
+<text x="183.10" y="400.96" fill="#885343">+****oooooo*+</text>
+<text x="251.61" y="400.96" fill="#926457">-</text>
+<text x="256.88" y="400.96" fill="#526778">:,,-</text>
+<text x="277.96" y="400.96" fill="#405468">++--+</text>
+<text x="304.31" y="400.96" fill="#526778">--</text>
+<text x="314.85" y="400.96" fill="#405468">+</text>
+<text x="320.12" y="400.96" fill="#526778">:,,--::,,,.</text>
+<text x="30.27" y="408.68" fill="#526778">..,::::::::::,,,,,,:,,,,,,,-</text>
+<text x="177.83" y="408.68" fill="#926457">-</text>
+<text x="183.10" y="408.68" fill="#885343">-+*ooooooo***o</text>
+<text x="256.88" y="408.68" fill="#526778">:,..,::::::::,,-::,,,..</text>
+<text x="30.27" y="416.40" fill="#526778">..,,:::::::::,,,,,::::::,,,:</text>
+<text x="177.83" y="416.40" fill="#885343">*++*oooooo**o</text>
+<text x="246.34" y="416.40" fill="#704132">x</text>
+<text x="251.61" y="416.40" fill="#405468">*</text>
+<text x="256.88" y="416.40" fill="#526778">:,......,,,::,,:::,,,..</text>
+<text x="35.54" y="424.12" fill="#526778">..,,:,,,,,,,,,,,,::::,,,...</text>
+<text x="177.83" y="424.12" fill="#405468">-</text>
+<text x="183.10" y="424.12" fill="#885343">**++*****</text>
+<text x="230.53" y="424.12" fill="#704132">*o</text>
+<text x="241.07" y="424.12" fill="#293e52">o</text>
+<text x="246.34" y="424.12" fill="#405468">*-</text>
+<text x="256.88" y="424.12" fill="#526778">,......,:,,,,,,::,,....</text>
+<text x="35.54" y="431.84" fill="#526778">...,,,,,,,,,,,..,,,,,,,.....</text>
+<text x="183.10" y="431.84" fill="#405468">:</text>
+<text x="188.37" y="431.84" fill="#704132">+*+++**o</text>
+<text x="230.53" y="431.84" fill="#293e52">o*</text>
+<text x="241.07" y="431.84" fill="#405468">++</text>
+<text x="251.61" y="431.84" fill="#526778">,,,....,,,,,,,.,,,,.....</text>
+<text x="40.81" y="439.56" fill="#526778">...,....,...................,</text>
+<text x="193.64" y="439.56" fill="#405468">-</text>
+<text x="198.91" y="439.56" fill="#704132">-</text>
+<text x="204.18" y="439.56" fill="#293e52">++++++-</text>
+<text x="241.07" y="439.56" fill="#704132">+</text>
+<text x="246.34" y="439.56" fill="#405468">:</text>
+<text x="251.61" y="439.56" fill="#526778">.,,.....,.......,,,....</text>
+<text x="51.35" y="447.28" fill="#526778">.........................&#160;.</text>
+<text x="193.64" y="447.28" fill="#405468">,</text>
+<text x="198.91" y="447.28" fill="#293e52">:</text>
+<text x="204.18" y="447.28" fill="#704132">:</text>
+<text x="209.45" y="447.28" fill="#293e52">:---:::</text>
+<text x="246.34" y="447.28" fill="#526778">.....................</text>
+<text x="193.64" y="455.00" fill="#405468">.</text>
+<text x="198.91" y="455.00" fill="#293e52">..,,,,,,</text>
+<text x="241.07" y="455.00" fill="#405468">.</text>
+<text x="288.50" y="455.00" fill="#526778">.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;...</text>
+</g>
+<mask id="portrait-mask" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="20" y="59" width="370" height="407"><use xlink:href="#portrait-glyphs"/></mask>
+</defs>
+<g font-family="Menlo, Monaco, Consolas, monospace">
+<rect x="1" y="1" width="1078" height="526" rx="13" fill="#f8fafc" stroke="#b2beca" stroke-width="2"/>
+<path d="M14 2h1052q12 0 12 12v28H2V14Q2 2 14 2Z" fill="#edf1f5"/>
+<path d="M14 526h1052q12 0 12-12v-28H2v28q0 12 12 12Z" fill="#edf1f5"/>
+<path d="M2 42h1076 M2 486h1076 M416 61v404" fill="none" stroke="#b2beca"/>
+<circle cx="23" cy="22" r="5.5" fill="#ff6058"/>
+<circle cx="42" cy="22" r="5.5" fill="#ffbf3e"/>
+<circle cx="61" cy="22" r="5.5" fill="#2acb52"/>
+<text x="540" y="27" fill="#526271" font-size="15" font-weight="400" text-anchor="middle">eli@elielalaw1 · ~/profile · zsh</text>
+<circle cx="988" cy="22" r="3" fill="#216e39"/>
+<text x="1047" y="27" fill="#526271" font-size="14" font-weight="400" text-anchor="end">public</text>
+<use xlink:href="#portrait-glyphs"/>
+<g mask="url(#portrait-mask)"><rect class="portrait-sweep" opacity="0" x="20" y="32" width="370" height="64" fill="url(#scan-light)"/></g>
+<text x="441" y="84" fill="#145484" font-size="22" font-weight="700" text-anchor="start">eli@elielalaw1</text>
+<path d="M650 77H1047" stroke="#b2beca"/>
+<text x="441" y="117" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Name</text>
+<path d="M496.8 112H909.2" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="117" fill="#145484" font-size="17" font-weight="400" text-anchor="end">Eli El-Alawi</text>
+<text x="441" y="143" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Study</text>
+<path d="M507.5 138H607.6" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="143" fill="#145484" font-size="17" font-weight="400" text-anchor="end">Interaction Design MSc · Malmö University</text>
+<text x="441" y="169" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Role</text>
+<path d="M496.8 164H815.6" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="169" fill="#145484" font-size="17" font-weight="400" text-anchor="end">Engineer and Designer</text>
+<text x="441" y="195" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Based in</text>
+<path d="M539.6 190H898.8" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="195" fill="#145484" font-size="17" font-weight="400" text-anchor="end">Malmö, Sweden</text>
+<text x="441" y="221" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Interests</text>
+<path d="M550.3 216H649.2" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="221" fill="#145484" font-size="17" font-weight="400" text-anchor="end">Wearables · Sports tech · Sensor data</text>
+<text x="441" y="269" fill="#664498" font-size="20" font-weight="700" text-anchor="start">Public activity</text>
+<path d="M631 263H1047" stroke="#b2beca"/>
+<text x="441" y="305" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Last 24 weeks</text>
+<path d="M604 311H1047" stroke="#b2beca"/>
+<rect x="604.0" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="622.6" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="641.2" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="659.8" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="678.4" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="697.0" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="715.6" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="734.2" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="752.8" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="771.4" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="790.0" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="808.6" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="827.2" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="845.8" y="305" width="12" height="6" rx="1.5" fill="#307c4c"/>
+<rect x="864.4" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="883.0" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="901.6" y="304" width="12" height="7" rx="1.5" fill="#307c4c"/>
+<rect x="920.2" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="938.8" y="301" width="12" height="10" rx="1.5" fill="#2575b9"/>
+<rect x="957.4" y="304" width="12" height="7" rx="1.5" fill="#307c4c"/>
+<rect x="976.0" y="304" width="12" height="7" rx="1.5" fill="#307c4c"/>
+<rect x="994.6" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="1013.2" y="308" width="12" height="3" rx="1.5" fill="#c1ccd6"/>
+<rect x="1031.8" y="304" width="12" height="7" rx="1.5" fill="#307c4c"/>
+<text x="441" y="344" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Stack</text>
+<path d="M507.5 339H566.0" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="344" fill="#145484" font-size="17" font-weight="400" text-anchor="end">TypeScript · React Native · SwiftUI · Arduino</text>
+<text x="441" y="395" fill="#664498" font-size="20" font-weight="700" text-anchor="start">Contact</text>
+<path d="M535 389H1047" stroke="#b2beca"/>
+<text x="441" y="425" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Portfolio</text>
+<path d="M550.3 420H826.0" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="425" fill="#145484" font-size="17" font-weight="400" text-anchor="end">elielalaw1.github.io</text>
+<text x="441" y="451" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">LinkedIn</text>
+<path d="M539.6 446H742.8" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
+<text x="1047" y="451" fill="#145484" font-size="17" font-weight="400" text-anchor="end">linkedin.com/in/eli-el-alawi</text>
+<rect x="17" y="494" width="77" height="24" rx="4" fill="#216e39"/>
+<text x="55" y="511" fill="#f8fafc" font-size="15" font-weight="700" text-anchor="middle">main</text>
+<text x="111" y="511" fill="#145484" font-size="15" font-weight="400" text-anchor="start">eli@elielalaw1:~$</text>
+<rect x="281" y="498" width="8" height="15" rx="1" fill="#216e39"/>
+<text x="1047" y="511" fill="#526271" font-size="14" font-weight="400" text-anchor="end">UTF-8   │   github.com/elielalaw1</text>
+</g>
+</svg>
