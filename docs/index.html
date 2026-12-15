@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161b16">
+  <meta name="description" content="Explore five projects by Eli El-Alawi on a pixel map made from his GitHub activity.">
+  <title>Project Arcade · Eli El-Alawi</title>
+  <link rel="stylesheet" href="arcade.css">
+  <script type="module" src="arcade.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="https://github.com/elielalaw1">← GitHub profile</a>
+    <a href="https://elielalaw1.github.io/">Portfolio ↗</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>Project<br>Arcade</h1>
+      <p>Five projects by Eli El-Alawi. Pick a checkpoint to see what I built.</p>
+    </div>
+
+    <section class="console" aria-label="Project map">
+      <div class="readout">
+        <h2>2026 contribution map</h2>
+        <span id="progress" aria-live="polite" hidden>0 / 5 discovered</span>
+      </div>
+      <div class="map" id="map" aria-label="Project checkpoint selector">
+        <canvas id="calendar" width="424" height="96" aria-hidden="true"></canvas>
+        <div id="player" aria-hidden="true" hidden>
+          <i></i>
+        </div>
+        <div class="checkpoints">
+          <button type="button" data-project="orbi" style="--column: 12%" aria-label="ORBI’s Playground"><span aria-hidden="true">01</span></button>
+          <button type="button" data-project="apex" style="--column: 31%" aria-label="APEX / VIP"><span aria-hidden="true">02</span></button>
+          <button type="button" data-project="sleeve" style="--column: 50%" aria-label="Sleeve"><span aria-hidden="true">03</span></button>
+          <button type="button" data-project="likelab" style="--column: 69%" aria-label="LikeLab"><span aria-hidden="true">04</span></button>
+          <button type="button" data-project="fitbud" style="--column: 88%" aria-label="FitBud"><span aria-hidden="true">05</span></button>
+        </div>
+      </div>
+      <div class="months" aria-hidden="true"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span><span>DEC</span></div>
+      <div class="controls">
+        <button id="prev" type="button" aria-label="Previous checkpoint">←</button>
+        <p id="selected" aria-live="polite">ORBI’s Playground</p>
+        <button id="next" type="button" aria-label="Next checkpoint">→</button>
+        <button id="discover" type="button" aria-controls="project">Discover <span aria-hidden="true">↵</span></button>
+      </div>
+      <p class="map-note">Activity snapshot from the public GitHub profile · 15 Dec 2026</p>
+    </section>
+
+    <article id="project" class="project" hidden aria-labelledby="project-title">
+      <img id="project-image" alt="">
+      <div>
+        <p id="project-status" class="project-status"></p>
+        <h2 id="project-title"></h2>
+        <p id="project-summary"></p>
+        <a id="project-link" class="case-link">Open case study ↗</a>
+      </div>
+    </article>
+
+    <nav class="direct" aria-label="Direct project links">
+      <h2>Project links</h2>
+      <div>
+        <a href="https://elielalaw1.github.io/orbi.html">ORBI</a>
+        <a href="https://elielalaw1.github.io/apex.html">APEX / VIP</a>
+        <a href="https://elielalaw1.github.io/sleeve.html">Sleeve</a>
+        <a href="https://elielalaw1.github.io/likelab.html">LikeLab</a>
+        <a href="https://elielalaw1.github.io/fitbud.html">FitBud</a>
+      </div>
+    </nav>
+  </main>
+</body>
+</html>

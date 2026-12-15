@@ -6,6 +6,14 @@
 
 I'm an Interaction Design master's student at Malmö University and Founding Engineer & UX Lead at LikeLab. I'm drawn to wearables and sports tech. I like building the whole interaction, from what someone sees and does to the code, data and hardware that make it work.
 
+## Project Arcade
+
+<a href="https://elielalaw1.github.io/elielalaw1/">
+  <img src="./media/arcade-cover.webp" width="100%" alt="Play Project Arcade. Five checkpoints on a pixel map drawn from Eli’s 2026 GitHub activity.">
+</a>
+
+[**Press start**](https://elielalaw1.github.io/elielalaw1/) · Move between five checkpoints with the arrow keys or tap one to open its project.
+
 ## Selected projects
 
 ### ORBI’s Playground · A character steered by hand
