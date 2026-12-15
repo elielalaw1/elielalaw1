@@ -18,7 +18,7 @@ jobs:
         run: python3 scripts/render_badge.py
       - name: Publish changes
         run: |
-          git add media/profile-portrait-dark.svg media/profile-portrait-light.svg
+          git add media/profile-mono-dark.svg media/profile-mono-light.svg
           if git diff --cached --quiet; then
             exit 0
           fi
