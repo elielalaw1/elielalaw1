@@ -584,8 +584,8 @@
 <rect x="957.4" y="305" width="12" height="6" rx="1.5" fill="#307c4c"/>
 <rect x="976.0" y="304" width="12" height="7" rx="1.5" fill="#307c4c"/>
 <rect x="994.6" y="307" width="12" height="4" rx="1.5" fill="#7aa787"/>
-<rect x="1013.2" y="306" width="12" height="5" rx="1.5" fill="#7aa787"/>
-<rect x="1031.8" y="302" width="12" height="9" rx="1.5" fill="#2575b9"/>
+<rect x="1013.2" y="305" width="12" height="6" rx="1.5" fill="#307c4c"/>
+<rect x="1031.8" y="301" width="12" height="10" rx="1.5" fill="#2575b9"/>
 <text x="441" y="344" fill="#8f461d" font-size="17" font-weight="400" text-anchor="start">Stack</text>
 <path d="M507.5 339H566.0" stroke="#b2beca" stroke-width="2.5" stroke-dasharray="2 6"/>
 <text x="1047" y="344" fill="#145484" font-size="17" font-weight="400" text-anchor="end">TypeScript · React Native · SwiftUI · Arduino</text>
